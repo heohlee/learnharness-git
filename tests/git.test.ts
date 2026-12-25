@@ -123,6 +123,8 @@ describe("init", () => {
 		"!plugins/*/data/",
 		"# Graph layout: rewritten whenever the graph is opened, and recomputed if missing.",
 		"graph/positions.json",
+		"# Local dictation speech models: large binaries downloaded by the app.",
+		"dictation/models/",
 		"",
 	].join("\n");
 	const GITATTRIBUTES = "graph/*.jsonl merge=union\n";
